@@ -14,8 +14,9 @@ Once the plugin is installed, locate Eclipse launcher file in Project or Command
 
 ##Functionality limitations:
 
-* Current support for one Eclipse macro only: 
-    * _$workspace_loc_
+* Supported Eclipse macros: 
+    * $workspace_loc
+    * $project_loc (for Maven)
 * Current support for the following Eclipse launch configurations:
     * local Java application - converted to run configuration
     * program launch - converted to external tool
