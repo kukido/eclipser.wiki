@@ -1,9 +1,11 @@
 ##About
-Eclipser will automatically convert Eclipse launch configurations into IntelliJ IDEA configurations:
+Eclipser can convert the following Eclipse launch configurations into IntelliJ IDEA run configurations:
 
-* local Java application Eclipse launcher is converted into run configuration
-* program launch Eclipse launcher is converted into external tool in Tools menu
-* Maven launcher is converted into Maven run configuration [experimental]
+* Local Java application Eclipse launcher
+* Program launch Eclipse launcher (converted into external tool in Tools menu)
+* Maven launch configuration
+* Remote Java application Eclipse launcher
+* Ant launch configuration
 
 ##How-to-use
 Once the plugin is installed, locate Eclipse launcher file in Project or Commander view. Right-click on the file. If the launcher configuration contained in the file supported by Eclipser, you will see "Convert with Eclipser" option in context menu. Select the option and Eclipser will covert launcher configuration into IntelliJ IDEA run configuration or external tool. Converted external tools will be grouped under Tools > Eclipser.
@@ -17,10 +19,6 @@ Once the plugin is installed, locate Eclipse launcher file in Project or Command
 * Supported Eclipse macros: 
     * $workspace_loc
     * $project_loc (for Maven)
-* Current support for the following Eclipse launch configurations:
-    * local Java application - converted to run configuration
-    * program launch - converted to external tool
-    * Maven launcher - converted to run configuration
 	
 ##Disclaimer:
 
